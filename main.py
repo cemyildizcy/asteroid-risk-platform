@@ -343,9 +343,8 @@ if __name__ == "__main__":
     print("="*60)
 
     # --- Ayarlar ---
-    # API key'ini buraya yaz veya ortam değişkeni olarak ayarla
-    # Ortam değişkeni kullanmak için: set NASA_API_KEY=senin_keyin (cmd'de)
-    API_KEY = os.environ.get("NASA_API_KEY", "HZtXk3YTm2etDKMjOLPnYdrepepq0XwM0wyEtCfO")
+    # API key'ini ortam değişkeni olarak ayarla veya DEMO_KEY kullan
+    API_KEY = os.environ.get("NASA_API_KEY", "DEMO_KEY")
     BASLANGIC = "2024-11-05"  # 6 ay öncesi
     BITIS = "2025-05-05"      # bugün
 
